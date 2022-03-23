@@ -1,5 +1,4 @@
 # CHECK AND REPORT ISSUE
-# ----------------------
 
 ## REFERRER
 ### GITHUB MASTER REOSITORY
