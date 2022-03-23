@@ -25,12 +25,6 @@ $ sudo sed -i 's/package/root/' /var/packages/crowdsec-firewall-bouncer/conf/pri
 In WebUI, start crowdsec service then start crowdsec-firewall-bouncer service
 The first startup may take some times to init (download GEOIP)
 
-## What's Changed
-* fix tags of docker workflow by @erdoukki in https://github.com/crowdsecurity/spksrc-crowdsec/pull/2
-* crowdsec: fixes by @erdoukki in https://github.com/crowdsecurity/spksrc-crowdsec/pull/3
-* fix build check : remove missing arch from CI build by @erdoukki in https://github.com/crowdsecurity/spksrc-crowdsec/pull/4
-* fix tag grep build by @erdoukki in https://github.com/crowdsecurity/spksrc-crowdsec/pull/5
-
 # CROWDSEC FIREWALL BOUNCER
 ## CROWDSEC SYNOLOGY COMMUNITY PACKAGES
 ### QUICKGUIDE
